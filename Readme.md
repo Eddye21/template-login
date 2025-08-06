@@ -5,7 +5,6 @@ A sleek and responsive login interface built with pure HTML and CSS. Ideal for w
 ## ✨ Features
 
 - Minimalist and elegant design  
-- Toggle between email and phone login  
 - Password input field  
 - Links for password recovery and account creation 
 
