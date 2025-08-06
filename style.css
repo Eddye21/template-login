@@ -1,0 +1,215 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    color: white;
+}
+
+.bg{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+background: #1A2533;
+background: linear-gradient(150deg, rgba(25, 45, 51, 1) 11%, rgba(0, 0, 0, 1) 45%, rgba(25, 45, 51, 1) 93%);
+}
+
+.principal-w{
+    display: flex;
+    background-color: #17212E;
+    width: 25vw;
+    height: 80vh;
+    border-radius: 20px;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+    position: relative;
+    border: solid 1px #394456;
+
+}
+
+.avatar-welcome{
+    position: static;
+    padding-top: 2.5rem;
+}
+
+.box-avatar{
+    display: flex;
+    justify-content: center;
+    width: 85px;
+    height: 75px;
+    background-color: #4B5766;
+    border-radius: 25px;
+    border: solid 1px #394456;
+}
+
+.avatar{
+    width: 50px;
+    fill: white;
+    color: white;
+}
+
+.text{
+    padding-top: 1.2rem;
+    align-items: center;
+}
+
+h1{ 
+    font-size: 2.5rem;
+    padding-bottom: 1rem;
+}
+
+
+p{
+    padding-left: 3.4rem;
+}
+
+.option{
+    margin-top: 2rem;
+    width: 90%;
+    height: 10%;
+    border-radius: 10px;
+}
+
+.box-options{
+    width: 90%;
+    height: 9%;
+    border-radius: 15px;
+    background-color: #192432;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    position: absolute;
+    border: solid 1px #394456;
+}
+
+.transparent{
+    margin-left: 5px;
+    margin-right: 5px;
+    margin-top: 1px;
+    align-items: center;
+    justify-content: center;
+    padding-top: 1rem;
+    width: 50%;
+    height: 55px;
+}
+
+.transparent.first{
+    width: 50%;
+    background-color: #4B5766;
+    border-radius: 10px;
+    margin: 8px;
+    border: solid 1px #374254;
+}
+
+.transparent.second{
+    padding-left: 1rem;
+}
+
+.transparent>p{
+    font-size: 18px;
+}
+
+.inputs{
+    display: flex;
+    flex-direction: column;
+    margin-top: 2rem;
+}
+
+.input-email>.email-img, .input-password>.locker-img{
+    width: 30px;
+    height: 30px;
+    margin-left: 1rem;
+    margin-top: .5rem;
+}
+
+.input-email, .input-password{
+    margin-bottom: 1.5rem;
+    display: flex;
+    background-color: #192432;
+    width: 25rem;
+    height: 4.5rem;
+    padding-top: .5rem;
+    border-radius: 20px;
+    border: solid 1px #394456;
+}
+
+.input-password{
+    justify-content: space-between;
+}
+
+.email, .password, .button-sign{
+    font-size: 1rem;
+    border:1px solid #192432;
+    margin-top: .5rem;
+    margin-left: 1rem;
+    width: 14rem;
+    height: 2rem;
+    background-color: #192432;
+}
+
+.password{
+    margin-right: 5rem;
+}
+
+.see-password{
+    margin-top: .8rem;
+    margin-right: 4rem;
+    height: 25px;
+    width: 30px;
+}
+
+.button-sign{
+    width: 25rem;
+    margin-left: 0px;
+    height: 4rem;
+    border-radius: 1rem;
+    border: solid 1px #394456;
+}
+
+.reset{
+    margin-right: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.reset-password, .create-account{
+    margin-left: 10px;
+    padding-top: 2rem;
+    padding-bottom: 1rem;
+}
+
+.create-account{
+    padding-top: 1rem;
+}
+
+.box-section{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-left: 2rem;
+}
+
+.box{
+    width: 160px;
+    height: 2px;
+}
+
+.box.first{
+    background: #374254;
+background: linear-gradient(90deg, rgba(55, 66, 84, 1) 0%, rgba(25, 36, 50, 1) 0%, rgba(55, 66, 84, 1) 58%);
+}
+
+.box.second{
+background: #374254;
+background: linear-gradient(90deg, rgba(55, 66, 84, 1) 0%, rgba(25, 36, 50, 1) 100%, rgba(55, 66, 84, 1) 92%);
+}
+
+.box-text{
+    padding-left: 5px;
+    padding-right: 5px;
+}
